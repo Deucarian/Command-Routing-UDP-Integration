@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.command-routing.udp-integration",
-  "displayName": "Deucarian Command Routing UDP Integration",
+  "displayName": "KernKit Command Routing UDP Integration",
   "samplePolicy": "compiled-example",
   "operationalPackage": true,
   "ownedCapabilities": [
