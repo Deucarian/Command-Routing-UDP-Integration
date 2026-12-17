@@ -1,4 +1,4 @@
-# Deucarian Command Routing UDP Integration
+# KernKit Command Routing UDP Integration
 
 UDP transport and Python interoperability for
 `com.deucarian.command-routing`.
@@ -45,7 +45,7 @@ boundary; handlers continue to depend only on Command Routing abstractions.
 
 ## Editor
 
-Open **Deucarian Control Center > Communication > UDP Command Transport** to create or
+Open **KernKits Control Center > Communication > UDP Command Transport** to create or
 inspect settings, copy a Python example, and review package diagnostics.
 
 The package never logs or stores command payloads. Any application result

@@ -1,8 +1,8 @@
 {
   "name": "com.deucarian.command-routing.udp-integration",
   "version": "0.1.6",
-  "displayName": "Deucarian Command Routing UDP Integration",
-  "description": "UDP transport, Unity main-thread delivery, and Python interoperability for Deucarian Command Routing.",
+  "displayName": "KernKit Command Routing UDP Integration",
+  "description": "UDP transport, Unity main-thread delivery, and Python interoperability for KernKit Command Routing.",
   "unity": "2021.3",
   "license": "MIT",
   "author": {
@@ -13,7 +13,7 @@
     "url": "git+https://github.com/Deucarian/Command-Routing-UDP-Integration.git"
   },
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "commands",
     "udp",
     "python",
